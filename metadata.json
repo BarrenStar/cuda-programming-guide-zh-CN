@@ -1,0 +1,39 @@
+{
+  "title": "CUDA Programming Guide",
+  "release": "13.5",
+  "publisher": "NVIDIA Corporation",
+  "original_document_date": "2026-10-31",
+  "official_html": "https://docs.nvidia.com/cuda/cuda-programming-guide/",
+  "official_pdf": "https://docs.nvidia.com/cuda/cuda-programming-guide/pdf/cuda-programming-guide.pdf",
+  "official_eula": "https://docs.nvidia.com/cuda/eula/index.html",
+  "original_pdf_included": false,
+  "original_pdf_sha256": "b18264f6a4b094b1e9374318bd1afe972e18a6e47b22a8478c08eee4121ec4e9",
+  "translation": {
+    "language": "zh-CN",
+    "language_name": "Simplified Chinese",
+    "unofficial": true,
+    "method": "AI-assisted translation and layout optimization",
+    "completion_date": "2026-12-26",
+    "coverage": "Chapters 1-6, original PDF pages 21-770; cover, table of contents and front matter excluded",
+    "files": [
+      {
+        "path": "cuda-programming-guide-release-13.5-zh-en.pdf",
+        "edition": "bilingual-english-chinese",
+        "page_count": 1500,
+        "sha256": "723085cf32cef76aeb36327a30b00a58c3a22719fa828500277642026168e502"
+      },
+      {
+        "path": "cuda-programming-guide-release-13.5-zh.pdf",
+        "edition": "chinese-only",
+        "page_count": 750,
+        "sha256": "62214168903d5c9a7baf180120cb20aafb30aec46c9ec054e3608aa7b4ab8feb"
+      }
+    ]
+  },
+  "redistribution": {
+    "status": "nvidia-permission-required-before-public-distribution",
+    "original_copyright": "Copyright 2007-2026 NVIDIA Corporation and affiliates. All rights reserved.",
+    "open_license_granted": false,
+    "licensing_contact": "nvidia-compute-license-questions@nvidia.com"
+  }
+}
